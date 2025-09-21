@@ -1,0 +1,15 @@
+{
+  "name": "crudapi",
+  "version": "1.0.0",
+  "description": "small porject of crud api ",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"nodemon server.js"
+   
+  
+
+  },
+  "author": "doua benmarzouk",
+  "license": "ISC"
+}
