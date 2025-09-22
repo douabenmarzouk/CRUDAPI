@@ -1,5 +1,6 @@
 const http = require('http');
-let movies = require("./data/movies.json");
+const movies = require('./data/movies.json');
+
 
 // Import handlers
 const getReq = require("./methods/get-request");
